@@ -98,6 +98,8 @@ function WordWithTooltip({ word, isKeyword }) {
 }
 
 function ReadComprehendLayer({ article }) {
+  const [showBackground, setShowBackground] = useState(false);
+
   const renderTextWithTooltips = (text) => {
     const keywords = new Set(article.vocabulary.map(v => v.word.toLowerCase()));
     const seenKeywords = new Set();
@@ -146,6 +148,29 @@ function ReadComprehendLayer({ article }) {
           <div className="content-body">
             {renderTextWithTooltips(article.content)}
           </div>
+
+          {article.backgroundKnowledge && (
+            <div className="background-knowledge-section">
+              <button 
+                className={`bk-toggle-btn ${showBackground ? 'active' : ''}`}
+                onClick={() => setShowBackground(!showBackground)}
+                aria-expanded={showBackground}
+              >
+                <span className="bk-title-text">
+                  <span className="bk-icon">💡</span> Background Knowledge
+                </span>
+                <span className="bk-arrow">{showBackground ? '▲' : '▼'}</span>
+              </button>
+              
+              <div className={`bk-content-wrapper ${showBackground ? 'expanded' : ''}`}>
+                <div className="bk-content-inner">
+                  <p className="bk-text">
+                    {article.backgroundKnowledge}
+                  </p>
+                </div>
+              </div>
+            </div>
+          )}
         </article>
 
         <aside className="definitions-panel glass-panel">

@@ -18,6 +18,7 @@ export const articles = [
 
   {
     id: 1,
+    backgroundKnowledge: "In Japan, a declining birthrate and teacher shortages have prompted schools to experiment with classroom technology. These small, humanoid robots are equipped with speech recognition software and artificial intelligence to assist young students with language acquisition. They function by listening to children read aloud, detecting hesitations, and offering supportive prompts. This setup creates a pressure-free environment because children often feel less self-conscious making mistakes in front of a machine than a human peer or teacher. Similar educational robotics trials are now expanding to other countries like South Korea and the United States. Ultimately, researchers hope these devices will supplement traditional teaching and boost student confidence in early literacy.",
     topic: "Technology",
     ageGroup: "elementary",
     title: "Robot Tutors Help Kids Read",
@@ -57,6 +58,7 @@ If a child gets stuck on a difficult word, the robot gives a gentle hint. It doe
   },
   {
     id: 2,
+    backgroundKnowledge: "For decades, giant pandas were one of the world's most threatened species due to habitat loss and deforestation in China. In response, the Chinese government established dozens of nature reserves and planted vast corridors of bamboo, which makes up 99% of a panda's diet. These conservation efforts have successfully reconnected isolated panda groups, allowing them to find mates and reproduce. As a result, the wild panda population has grown to over 1,800, leading the International Union for Conservation of Nature (IUCN) to upgrade their status from \"endangered\" to \"vulnerable.\" However, climate change still threatens up to a third of their remaining bamboo habitats. Environmentalists continue to emphasize the importance of protected ecological zones to secure the species' long-term survival.",
     topic: "Science",
     ageGroup: "elementary",
     title: "Good News for Giant Pandas!",
@@ -96,6 +98,7 @@ Pandas love to eat bamboo, and they need a lot of space to roam. By planting mor
   },
   {
     id: 3,
+    backgroundKnowledge: "The International Space Station (ISS) hosts advanced agricultural experiments to study how plants grow in microgravity. Astronauts use a specialized vegetable production system called \"Veggie,\" which features chambers equipped with red, blue, and green LED lights to simulate sunlight. Since there is no natural gravity to guide root growth, plants are grown in nutrient-rich clay \"pillows\" that distribute water evenly. Learning to grow fresh food in space is critical for long-term crewed missions, such as prospective journeys to Mars, which would take years to complete. Fresh produce also provides astronauts with vital nutrients and helps boost psychological well-being during isolation. Scientists are currently testing a variety of crops, including leafy greens, dwarf tomatoes, and peppers.",
     topic: "Science",
     ageGroup: "elementary",
     title: "A Garden in Space",
@@ -135,6 +138,7 @@ Growing food in space is very important for the future. If humans want to travel
   },
   {
     id: 4,
+    backgroundKnowledge: "Millions of tons of plastic waste enter the world's oceans every year, accumulating in massive circular current systems known as gyres. The Ocean Cleanup, a non-profit organization founded by Boyan Slat, developed floating barriers to collect this debris. These U-shaped barriers float on the surface and act as an artificial coastline, trapping plastic carried by natural ocean currents. The system is designed to move slowly to allow marine life, such as fish and sea turtles, to swim underneath safely. Periodically, support vessels retrieve the collected waste and transport it back to land for sorting and recycling. This technology represents a major step forward in addressing the Great Pacific Garbage Patch and protecting marine ecosystems from microplastic contamination.",
     topic: "Science",
     ageGroup: "elementary",
     title: "The Ocean's Giant Vacuum Cleaner",
@@ -174,6 +178,7 @@ This machine is very smart. It moves slowly so that fish can swim under it and s
   },
   {
     id: 5,
+    backgroundKnowledge: "As the world seeks to reduce its reliance on fossil fuels, small-scale wind turbines are becoming popular for residential energy production. These micro-turbines convert kinetic energy from the wind into electrical energy using rotating blades connected to a generator. Unlike massive commercial wind farms, residential systems are designed to operate at lower heights and in variable wind conditions. They provide homeowners with a decentralized source of clean, renewable energy, reducing utility bills and lowering carbon footprints. Governments in several countries offer financial incentives and tax credits to encourage families to install these systems. While upfront costs can be high, the long-term environmental and financial benefits make wind power a key pillar of local green initiatives.",
     topic: "Science",
     ageGroup: "elementary",
     title: "Small Fans, Big Power",
@@ -213,6 +218,7 @@ Wind power is great because it doesn't make the air dirty like coal or oil does.
   },
   {
     id: 6,
+    backgroundKnowledge: "Traditional school buses run on diesel engines, which emit harmful pollutants that can trigger respiratory issues like asthma in children. To address this, school districts across North America and Europe are transitioning to electric school buses powered by large lithium-ion battery packs. These zero-emission vehicles produce no exhaust, significantly improving local air quality around schools and neighborhoods. Furthermore, electric buses operate almost silently, reducing noise pollution and helping drivers monitor students more effectively. Although electric buses have higher initial purchase prices than diesel models, they require less maintenance and have lower fuel costs over time. Funding from government grants, such as the U.S. Clean School Bus Program, is helping speed up this transition.",
     topic: "Technology",
     ageGroup: "elementary",
     title: "Quiet and Clean School Buses",
@@ -255,6 +261,7 @@ Electric buses are much better for the health of children and the planet. Becaus
 
   {
     id: 7,
+    backgroundKnowledge: "A sudden rise in global oil prices often signals geopolitical instability or supply chain disruptions. In April 2026, Brent crude oil surged to $111 per barrel, primarily driven by conflict and a naval blockade in the Middle East. Oil is a foundational commodity, meaning its price directly influences the cost of manufacturing, agriculture, and transportation. When oil prices rise, shipping companies charge higher freight rates, which leads to increased retail prices for food, clothing, and electronics. This broad rise in prices across the economy is called inflation, and it reduces the purchasing power of consumers. Central banks and economists monitor these fluctuations closely, as prolonged energy crises can trigger global economic recessions.",
     topic: "Economics",
     ageGroup: "middle-school",
     title: "Global Energy Crisis: Oil Hits $111 Per Barrel",
@@ -296,6 +303,7 @@ When energy prices rise this quickly, it impacts almost everything we buy. Shipp
   },
   {
     id: 8,
+    backgroundKnowledge: "The Organization of the Petroleum Exporting Countries (OPEC) was founded in 1960 to coordinate oil policies and stabilize international markets. Historically, OPEC members agreed to production quotas to control global supply and maintain stable oil prices. The United Arab Emirates (UAE) has recently sought to maximize its oil production to fund its domestic transition toward finance, tourism, and renewable energy. Leaving OPEC allows the UAE to produce oil at full capacity, granting the nation greater economic flexibility. However, this departure weakens the cartel's collective bargaining power and could spark price wars among major oil producers. The event represents a significant shift in geopolitical influence within the Middle East and the global energy market.",
     topic: "Economics",
     ageGroup: "middle-school",
     title: "The UAE Leaves OPEC: A Shift in Power",
@@ -337,6 +345,7 @@ This decision has sent ripples through the global market. Without the UAE, OPEC 
   },
   {
     id: 9,
+    backgroundKnowledge: "The rapid development of large language models has led to the creation of automated grading software for educational institutions. Proponents argue that AI-assisted grading saves teachers valuable time, allowing them to focus on lesson planning and individual student support. However, the technology has sparked significant controversy among educators, parents, and students. Concerns include the AI's inability to appreciate creative writing, unique voice, or complex personal perspectives. There are also worries about algorithmic bias, where software might penalize students who use non-standard dialects. Consequently, school boards are struggling to find a balance between technological efficiency and the human element of teaching.",
     topic: "Technology",
     ageGroup: "middle-school",
     title: "The AI Grading Debate in Schools",
@@ -378,6 +387,7 @@ However, many parents and students are worried. They argue that a machine cannot
   },
   {
     id: 10,
+    backgroundKnowledge: "The Great Barrier Reef in Australia is the largest coral reef system in the world, but it has suffered severe damage from marine heatwaves. When water temperatures rise, corals expel the colorful algae living in their tissues, a process known as coral bleaching that can lead to coral death. To combat this, scientists are implementing active restoration projects, including a technique called \"coral larval reseeding.\" Researchers collect coral eggs and sperm, rear them in floating nurseries, and then deposit the healthy larvae onto damaged parts of the reef. While these efforts have shown promising local success, scientists emphasize that reef restoration cannot succeed without global action to reduce greenhouse gas emissions. Protecting these ecosystems is crucial, as they support a quarter of all marine life.",
     topic: "Science",
     ageGroup: "middle-school",
     title: "New Hope for the Great Barrier Reef",
@@ -419,6 +429,7 @@ The Great Barrier Reef is home to thousands of species of fish and sea turtles. 
   },
   {
     id: 11,
+    backgroundKnowledge: "Commercial drone delivery systems use autonomous unmanned aerial vehicles (UAVs) to transport lightweight packages directly to customers. Companies like Amazon, Alphabet, and Walmart have invested heavily in this technology to solve the \"last-mile\" delivery problem, which is often the most expensive part of shipping. Drones can bypass traffic congestion, reducing delivery times for essential items like medicine and hot food to under thirty minutes. However, widespread adoption faces regulatory hurdles, particularly regarding airspace safety and collision avoidance systems. Public concerns also exist regarding noise pollution and the privacy implications of drone cameras flying over residential areas. Despite these hurdles, developers are working with aviation authorities to establish standardized flight corridors for commercial drones.",
     topic: "Technology",
     ageGroup: "middle-school",
     title: "The Rise of Drone Deliveries",
@@ -460,6 +471,7 @@ However, there are still some challenges to solve. Experts are working on new ru
   },
   {
     id: 12,
+    backgroundKnowledge: "E-sports, or competitive video gaming, has grown from a niche hobby into a multi-billion dollar global industry with millions of viewers. In recent years, the International Olympic Committee (IOC) has sought ways to engage younger generations who are less interested in traditional sports. To address this, the IOC officially approved the creation of the Olympic Esports Games, a separate event dedicated to competitive gaming. While players do not engage in intense physical running or jumping, e-sports require extreme hand-eye coordination, rapid reaction times, and deep strategic thinking. Some critics argue that video games lack the physical exertion required for the Olympics, while supporters point out that professional gamers train like elite athletes. This milestone represents a major validation of gaming as a legitimate competitive sport.",
     topic: "Culture",
     ageGroup: "middle-school",
     title: "Video Games Join the Olympics",
@@ -504,6 +516,7 @@ Some traditional sports fans disagree, arguing that gaming is not a physical act
 
   {
     id: 13,
+    backgroundKnowledge: "The Strait of Hormuz is a narrow, strategically vital waterway situated between the Persian Gulf and the Gulf of Oman. It serves as the primary transit route for approximately one-fifth of the world's petroleum consumption, making it a critical choke point for global energy security. Geopolitical tensions in the region frequently lead to threats of closure or naval blockades by regional powers, such as Iran. In 2026, a blockade of the strait led to an immediate energy crisis, with oil prices spiking and shipping companies rerouting vessels. Such disruptions have immediate global consequences, leading to inflation and threatening economic growth in importing countries. Resolving these crises usually requires intense international diplomacy and naval patrols to guarantee the freedom of navigation.",
     topic: "Civics",
     ageGroup: "high-school",
     title: "Tensions Rise at the Strait of Hormuz",
@@ -545,6 +558,7 @@ This situation represents a classic 'geopolitical standoff.' The Strait carries 
   },
   {
     id: 14,
+    backgroundKnowledge: "OpenAI was founded in 2015 as a non-profit research laboratory, with Elon Musk serving as a major initial financial backer and co-founder. The organization's stated mission was to develop artificial general intelligence (AGI) that would be safe and beneficial for all of humanity. However, as the computational costs of training massive models grew, OpenAI created a \"capped-profit\" subsidiary in 2019 and partnered closely with Microsoft. Elon Musk filed a lawsuit alleging that this shift violated the company's original charter by making OpenAI a closed-source product focused on commercializing tech. OpenAI defended its transition, arguing that commercial funding was the only way to compete with tech giants and fund advanced research. The legal battle reflects deep divisions in Silicon Valley over the safety, control, and commercialization of AI.",
     topic: "Technology",
     ageGroup: "high-school",
     title: "Musk vs. OpenAI: The Battle for AI's Soul",
@@ -586,6 +600,7 @@ OpenAI's leadership denies these claims, stating that the massive costs of build
   },
   {
     id: 15,
+    backgroundKnowledge: "Carbon dioxide removal (CDR) encompasses technologies and practices that capture CO2 from the atmosphere and store it durably in geological, terrestrial, or ocean reservoirs. Methods include Direct Air Capture (DAC), which uses large fans and chemical reactions to extract carbon directly from ambient air. While many scientists agree that CDR is necessary to achieve net-zero emissions, environmental groups are highly skeptical. Critics worry that relying on carbon removal allows fossil fuel companies to delay phasing out coal, oil, and gas, creating a moral hazard. Additionally, current CDR technologies are energy-intensive, expensive, and have not yet been deployed at the scale needed to impact global warming. The debate highlights a fundamental clash between technological solutions and systemic changes in energy consumption.",
     topic: "Science",
     ageGroup: "high-school",
     title: "The Carbon Removal Controversy",
@@ -627,6 +642,7 @@ Critics argue that carbon removal is an expensive and unproven 'distraction' tha
   },
   {
     id: 16,
+    backgroundKnowledge: "A monitor's refresh rate refers to the number of times per second the display updates its image, measured in Hertz (Hz). Higher refresh rates, such as 120Hz or 240Hz, are popular because they make motion look smoother and reduce input lag during gaming. The release of a 720Hz OLED display by LG pushes this technology to unprecedented levels, aimed primarily at professional e-sports players. At this speed, the screen updates every 1.4 milliseconds, providing near-instantaneous visual feedback. However, scientists debate the utility of such displays, as human visual perception has biological limits in tracking high-speed motion. While some experts argue that the difference between 360Hz and 720Hz is imperceptible to most people, others suggest it still reduces motion blur and eye strain.",
     topic: "Technology",
     ageGroup: "high-school",
     title: "720Hz: Pushing the Limits of Human Sight",
@@ -668,6 +684,7 @@ However, the announcement has sparked a scientific debate: can the human eye act
   },
   {
     id: 17,
+    backgroundKnowledge: "Global military spending has reached historic highs, driven by escalating conflicts and strategic competition among major powers. This increase reflects growing instability in regions like Eastern Europe and the Middle East, prompting nations to invest heavily in defense modernization. The allocation of trillions of dollars to defense budgets highlights the classic economic concept of the \"guns vs. butter\" trade-off. When governments prioritize military readiness, they must often redirect funds away from public services like education, healthcare, and infrastructure. While defense advocates argue that strong military capabilities act as a deterrent to maintain peace, critics suggest that an arms race can increase the likelihood of conflict. The record spending underscores the challenges of maintaining international security in a fractured geopolitical landscape.",
     topic: "Economics",
     ageGroup: "high-school",
     title: "Global Military Expenditure Hits Record $2.9 Trillion",
@@ -709,6 +726,7 @@ Economists warn that this 'arms race' has a hidden cost. When governments spend 
   },
   {
     id: 18,
+    backgroundKnowledge: "Free Trade Agreements (FTAs) are treaties between countries that reduce barriers to trade, such as tariffs and import quotas, to encourage economic cooperation. In 2026, India and New Zealand signed a historic FTA to open up market access for their respective core industries. For New Zealand, a small island nation heavily reliant on exports, the agreement provides access to India's population of 1.4 billion consumers. In return, India benefits from New Zealand's agricultural expertise and gains easier visa access for its high-tech service professionals. While domestic producers in both countries sometimes oppose trade deals out of fear of foreign competition, economists generally agree that FTAs boost overall GDP. The partnership highlights a strategic effort to diversify supply chains in the Indo-Pacific region.",
     topic: "Economics",
     ageGroup: "high-school",
     title: "India and New Zealand: A New Era of Trade",
@@ -753,6 +771,7 @@ For India, the deal provides easier visa access for its skilled professionals, a
 
   {
     id: 19,
+    backgroundKnowledge: "The conflict in Iran represents a severe escalation of long-standing geopolitical tensions between Iran, its neighbors, and Western powers. The warfare has resulted in a massive humanitarian crisis, characterized by significant civilian casualties, infrastructure damage, and the displacement of thousands of families. A key focal point of the strategic conflict is the Strait of Hormuz, where blockades have disrupted global shipping and sent oil prices soaring. This disruption has triggered inflation and energy insecurity worldwide, demonstrating how localized wars can impact global markets. Diplomats from various international organizations are working to negotiate ceasefires, but conflicting national interests make a resolution difficult. The crisis highlights the vulnerability of global trade networks to regional military instability.",
     topic: "Social Studies",
     ageGroup: "adult",
     title: "The 2026 Iran War: Humanitarian and Strategic Costs",
@@ -794,6 +813,7 @@ The strategic landscape is equally turbulent. The U.S. administration is current
   },
   {
     id: 20,
+    backgroundKnowledge: "The United Arab Emirates (UAE) has historically been one of the most influential members of the Organization of the Petroleum Exporting Countries (OPEC). OPEC functions as a cartel, coordinating member nations' oil production levels to influence global crude oil prices. However, the UAE has recently invested billions in expanding its oil production capacity and wishes to monetize these reserves to fund its long-term economic diversification goals. By exiting OPEC, the UAE gains the autonomy to set its own production levels, bypassing group quotas. This decision has caused significant volatility in financial markets, as it threatens to weaken OPEC's control over oil prices. It also reflects a growing trend of nations prioritizing national economic interests over traditional international alliances.",
     topic: "Economics",
     ageGroup: "adult",
     title: "The UAE's OPEC Exit: A Tectonic Shift in Oil Markets",
@@ -835,6 +855,7 @@ The economic fallout was immediate, with market volatility spiking as analysts d
   },
   {
     id: 21,
+    backgroundKnowledge: "In economics, a \"market bubble\" occurs when the price of an asset or technology rises rapidly, driven by speculation and investor hype rather than actual earnings. The massive investments in artificial intelligence since 2023 have drawn comparisons to the dot-com bubble of the late 1990s. OpenAI's reported failure to meet its Q1 revenue targets has intensified concerns that the commercial market for AI services may not grow fast enough to justify the costs. Training and running large language models requires astronomical investments in data centers, specialized graphics processors (GPUs), and energy. If businesses and consumers are unwilling to pay high subscription fees, AI companies will struggle to achieve profitability. This market correction is forcing tech companies to focus more on cost efficiency and practical business applications.",
     topic: "Technology",
     ageGroup: "adult",
     title: "The AI Bubble: OpenAI's Revenue Miss and Market Realities",
@@ -876,6 +897,7 @@ The fallout was felt immediately in the stock market, with partners and infrastr
   },
   {
     id: 22,
+    backgroundKnowledge: "The prosecution of an individual for the attempted assassination of a president is a high-stakes legal proceeding governed by federal law. Under U.S. statutes, attempting to kill the president carries severe penalties, including life imprisonment or the death penalty. These trials involve complex security measures, coordinate multiple federal agencies like the FBI and Secret Service, and generate massive public attention. In this case, the legal proceedings must navigate a large volume of digital evidence, including security footage, communications data, and eyewitness testimonies. The trial also highlights concerns about political polarization and the rise of domestic extremism. Historically, trials of this magnitude serve as a test of the resilience and fairness of the federal judicial system under intense public pressure.",
     topic: "Civics",
     ageGroup: "adult",
     title: "Prosecuting the President: The Washington Assassination Trial",
@@ -917,6 +939,7 @@ Legal experts suggest that the trial will be a complex test of federal law, invo
   },
   {
     id: 23,
+    backgroundKnowledge: "Soils contain more carbon than the atmosphere and all vegetation combined, serving as a critical sink for greenhouse gases. For decades, climate models assumed that organic carbon stored in deep forest soils would remain locked away indefinitely. However, a long-term warming study has demonstrated that rising global temperatures accelerate the activity of soil microbes. These microbes break down organic matter more quickly, releasing carbon dioxide and methane back into the atmosphere. This release creates a positive feedback loop: warming causes more soil carbon to be released, which traps more heat, leading to further warming. This discovery suggests that global climate warming could happen much faster than previously projected, requiring more aggressive targets for emissions reductions.",
     topic: "Science",
     ageGroup: "adult",
     title: "The Soil Carbon Feedback Loop: A 40-Year Warning",
@@ -958,6 +981,7 @@ This discovery has profound implications for our climate models. If forest soils
   },
   {
     id: 24,
+    backgroundKnowledge: "In the United States, broadcast television and radio stations must obtain licenses from the Federal Communications Commission (FCC) to operate. By law, the FCC is an independent agency tasked with ensuring broadcasters operate in the \"public interest.\" However, because FCC commissioners are appointed by the president, critics have long feared that the licensing process could be used as a political tool. The administrative directive forcing ABC to undergo a rapid license renewal process has raised significant First Amendment concerns. Freedom of the press is protected under the U.S. Constitution to ensure that the media can criticize public figures without fear of government retaliation. The legal battle highlights the delicate balance between regulatory oversight and the preservation of free speech in a democracy.",
     topic: "Civics",
     ageGroup: "adult",
     title: "Media Freedom and Government Power: The ABC License Battle",
